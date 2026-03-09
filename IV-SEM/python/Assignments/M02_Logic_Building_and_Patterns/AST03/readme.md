@@ -1,19 +1,16 @@
-# Ticket Pricing
+# Sum of Digits
+
 
 ## Problem Statement
-Write a program for a cinema that asks for age and then calculates the price:
-'''
-Age < 5: Free
-Age 5–17: $10
-Age 18–64: $20
-Age 65+: $15
-'''
+Write a function sum_of_digits(n: int) -> int that returns the sum of digits of a number.
 
 ### Example
-Input:16
+Input: 
+123
 
-Output:
-10
+Output: 
+6
+
 
 ## Instructions
 1. Write your solution in `task.py`
